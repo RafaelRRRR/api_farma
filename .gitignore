@@ -1,0 +1,8 @@
+# Ignorar tudo
+*
+*/
+
+# Exceto os arquivos essenciais
+!api.py
+!.gitignore
+!requirements.txt
